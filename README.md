@@ -1,5 +1,7 @@
 # @slidphi/warrant-ucan
 
+> **Status: not published to npm.** `@slidphi/warrant-ucan` does not exist on the npm registry yet, so `npm install` will not work. Clone this repo and vendor or link the source to use it; the import name above is the intended package name. Warrant enforcement is off in production today — this is tested code, not a live deployment.
+
 Signed Warrant delegation chains: each hand-off from one agent to another carries a UCAN signature, so a spend permission can't be forged or widened along the way.
 
 ## Problem
